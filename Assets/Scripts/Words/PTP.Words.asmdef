@@ -1,0 +1,17 @@
+{
+    "name": "PTP.Words",
+    "rootNamespace": "PTP.Words",
+    "references": [
+        "GUID:b1f7abf9879b62142a2e10d1ed12337e",
+        "GUID:386839645c9e0ec449b0e97771e80b4e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

@@ -1,0 +1,17 @@
+{
+    "name": "PTP.Stages",
+    "rootNamespace": "PTP.Stages",
+    "references": [
+        "GUID:b1f7abf9879b62142a2e10d1ed12337e",
+        "GUID:b73f4add7557c4c47aa4eb13bdd4e89e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

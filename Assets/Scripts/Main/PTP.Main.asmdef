@@ -1,0 +1,25 @@
+{
+    "name": "PTP.Main",
+    "rootNamespace": "PTP.Main",
+    "references": [
+        "GUID:b1f7abf9879b62142a2e10d1ed12337e",
+        "GUID:f7bc5ba6474f1eb4fa64de9ba4420449",
+        "GUID:6f739d7d3ca34704796e00504bbfc4f7",
+        "GUID:386839645c9e0ec449b0e97771e80b4e",
+        "GUID:be67e6c72eb74c44a98198766a532051",
+        "GUID:dc84d197fac84e6ca526fd130a9693bb",
+        "GUID:1136524236ca6f346b0a8a6fa5c2a640",
+        "GUID:b73f4add7557c4c47aa4eb13bdd4e89e",
+        "GUID:04aa339cdac1d2c4ea43da7d7e2fac4c",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

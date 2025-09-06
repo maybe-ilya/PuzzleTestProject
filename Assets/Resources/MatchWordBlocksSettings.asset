@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05f098c9c7204f8f81e07b642f13cd64, type: 3}
+  m_Name: MatchWordBlocksSettings
+  m_EditorClassIdentifier: PTP.MatchWordBlocks::PTP.MatchWordBlocks.MatchWordBlocksSettings
+  _stageWordCount: 4
+  _stageWordCharacterCount: 6
+  _minWordBlockSize: 2
+  _maxWordBlockSize: 4

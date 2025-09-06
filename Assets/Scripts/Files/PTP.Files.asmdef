@@ -1,0 +1,17 @@
+{
+    "name": "PTP.Files",
+    "rootNamespace": "PTP.Files",
+    "references": [
+        "GUID:b1f7abf9879b62142a2e10d1ed12337e",
+        "GUID:2765e68924a08a94ea0ea66b31c0168f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
